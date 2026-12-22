@@ -14,3 +14,5 @@ An interactive Power BI dashboard designed to analyze electric vehicle (EV) data
 **Tools Used:** Power BI, DAX, Data Visualization, Data Analysis.
 
 This project demonstrates the use of Power BI to transform raw EV data into meaningful insights through interactive visualizations and dashboards.
+Screenshot :
+https://github.com/raushanbuildsdev/Electric_vehicle_Analytics/blob/main/Elec_vehicle_analytics.jpg
